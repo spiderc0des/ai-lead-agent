@@ -30,7 +30,7 @@ const LEAD_COLUMNS: { header: string; width: number; value: (l: WorkbookLead) =>
 
 export async function leadWorkbook(qualified: WorkbookLead[], needsReview: WorkbookLead[]): Promise<ArrayBuffer> {
   const wb = new ExcelJS.Workbook();
-  wb.creator = "Koya Lead Agent";
+  wb.creator = "Lead Agent";
 
   const sheet = (name: string, rows: WorkbookLead[], empty: string, columns = LEAD_COLUMNS) => {
     const ws = wb.addWorksheet(name, { views: [{ state: "frozen", ySplit: 1 }] });

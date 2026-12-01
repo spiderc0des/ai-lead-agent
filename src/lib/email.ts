@@ -25,7 +25,7 @@ const USER = process.env.MAIL_USER;
 const PASS = process.env.MAIL_APP_PASSWORD;
 /** The sender address. With Brevo it must be verified as a sender there. */
 const FROM = process.env.MAIL_FROM || USER;
-const FROM_NAME = process.env.MAIL_FROM_NAME || "Koya Lead Agent";
+const FROM_NAME = process.env.MAIL_FROM_NAME || "Lead Agent";
 
 export const emailProvider: "brevo" | "smtp" | null =
   BREVO_KEY && FROM ? "brevo" : USER && PASS ? "smtp" : null;
@@ -57,7 +57,7 @@ function shell(title: string, bodyHtml: string, ctaHref?: string, ctaLabel?: str
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0"><tr><td align="center">
 <table role="presentation" width="100%" style="max-width:560px;background:#ffffff;border:1px solid #e4e1d9;border-radius:10px;" cellpadding="0" cellspacing="0">
 <tr><td style="padding:24px 28px;">
-<p style="margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#8a8578;">Koya Lead Agent</p>
+<p style="margin:0 0 4px;font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:#8a8578;">Lead Agent</p>
 <h1 style="margin:0 0 16px;font-size:19px;line-height:1.3;">${escapeHtml(title)}</h1>
 ${bodyHtml}
 ${
@@ -66,7 +66,7 @@ ${
     : ""
 }
 </td></tr></table>
-<p style="margin:16px 0 0;font-size:12px;color:#8a8578;">You are receiving this because you started this run in Koya Lead Agent.</p>
+<p style="margin:16px 0 0;font-size:12px;color:#8a8578;">You are receiving this because you started this run in Lead Agent.</p>
 </td></tr></table></body></html>`;
 }
 

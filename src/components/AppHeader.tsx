@@ -27,9 +27,9 @@ export function AppHeader({ profile }: { profile: Profile }) {
             className="inline-flex h-7 w-7 items-center justify-center rounded-lg text-sm font-bold text-white"
             style={{ background: "var(--accent)" }}
           >
-            K
+            L
           </span>
-          <span className="text-sm">Koya Lead Agent</span>
+          <span className="text-sm">Lead Agent</span>
         </Link>
 
         {/* Right-aligned: the wordmark anchors the left, everything actionable

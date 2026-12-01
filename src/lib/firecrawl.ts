@@ -114,7 +114,7 @@ async function scrapeWithFetch(url: string): Promise<ScrapeResult> {
       // Identify honestly. No attempt to defeat access controls — the
       // outreach-safety guide forbids bypassing them.
       "User-Agent":
-        "KoyaLeadAgent/1.0 (+lead qualification research; contact via site owner)",
+        "LeadAgent/1.0 (+lead qualification research; contact via site owner)",
       Accept: "text/html,application/xhtml+xml",
     },
     signal: AbortSignal.timeout(30_000),

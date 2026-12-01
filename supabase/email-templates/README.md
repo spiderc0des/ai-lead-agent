@@ -6,9 +6,9 @@ They match the styling of the notification emails the app sends itself
 
 | Dashboard template | File | Subject |
 | --- | --- | --- |
-| Invite user | `invite-user.html` | You're invited to Koya Lead Agent |
-| Magic Link | `magic-link.html` | Your Koya Lead Agent sign-in link |
-| Confirm signup | `confirm-signup.html` | Confirm your email for Koya Lead Agent |
+| Invite user | `invite-user.html` | You're invited to Lead Agent |
+| Magic Link | `magic-link.html` | Your Lead Agent sign-in link |
+| Confirm signup | `confirm-signup.html` | Confirm your email for Lead Agent |
 
 ## Which one is sent when
 
@@ -25,7 +25,7 @@ They match the styling of the notification emails the app sends itself
 
 **Authentication → URL Configuration**
 
-- **Site URL**: the deployed origin, e.g. `https://koya-lead-agent.up.railway.app`.
+- **Site URL**: the deployed origin, e.g. `https://your-app.up.railway.app`.
   Every link is built from `{{ .SiteURL }}`, so a wrong value sends people to
   the wrong place.
 - **Redirect URLs**: add `https://<your-domain>/**` (and
